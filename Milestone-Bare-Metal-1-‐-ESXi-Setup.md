@@ -19,7 +19,9 @@ IPMI IP: 192.168.7.158ESXI Root Password: B@seb@ll2o2o!
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6f79c98f-5d7b-45fa-951d-727d5b0973d2)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1caa9059-e357-47f8-a8ae-b807884a7119)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6540b382-e6ae-41c0-a778-53614b647a4c)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/05de6aff-69cc-416d-973c-9904a9e4468d)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/580ccdf7-2ff5-4821-b327-b185c013a2cb)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8eb77670-2903-4e68-970f-d60dd85357e2)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/753350b5-543f-48ad-a2f1-13d9328b6e7a)
 
 # Reflection
