@@ -13,4 +13,13 @@ IPMI IP: 192.168.7.158ESXI Root Password: B@seb@ll2o2o!
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0d605563-a412-4e57-b30a-ba0747812f78)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/082331b7-9ca0-409c-9864-d41e6a93ea1a)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2b28f19b-fc17-4342-aa58-1ba3217ae963)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e9b8f8e4-d46e-4c0e-b1f3-a6c08809563e)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/ca7be905-d8c9-4cd4-83b4-c7aab1f5a0b6)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6e76c1de-a034-48ce-91d8-047bcaa6a994)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6f79c98f-5d7b-45fa-951d-727d5b0973d2)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1caa9059-e357-47f8-a8ae-b807884a7119)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6540b382-e6ae-41c0-a778-53614b647a4c)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/580ccdf7-2ff5-4821-b327-b185c013a2cb)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8eb77670-2903-4e68-970f-d60dd85357e2)
+
 # Reflection
