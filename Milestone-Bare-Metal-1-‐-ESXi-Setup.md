@@ -31,6 +31,9 @@ IPMI IP: 192.168.7.158ESXI Root Password: B@seb@ll2o2o!
 BREAK
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/19df8aef-a61d-48fe-8682-7b80e002c6ce)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2a793b84-9876-4796-a0c0-5ce0981eaa62)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7d048c8c-cf7a-4e1f-ae82-63588de8d943)
+
 
 
 
