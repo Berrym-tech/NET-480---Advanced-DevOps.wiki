@@ -30,11 +30,23 @@ IPMI IP: 192.168.7.158ESXI Root Password: B@seb@ll2o2o!
 
 BREAK
 
-![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/19df8aef-a61d-48fe-8682-7b80e002c6ce)
-![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2a793b84-9876-4796-a0c0-5ce0981eaa62)
-![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7d048c8c-cf7a-4e1f-ae82-63588de8d943)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e1e6d6d4-b7d3-4847-8af2-82775e95a27b)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a84c3820-8125-4d0f-952a-9fa572655a76)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c9f788c1-cd31-4a8c-bacd-d3b6e76a5fdf)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a3b75857-f773-4de4-aefd-4eeb08d2717d)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/745938f2-5ee8-4551-a507-995c53f33641)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7fed7bee-4979-4f53-9995-a9a942aa9605)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/02884f1d-c709-47ee-820f-88f5febf448d)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/28c44698-e392-4a6a-82dd-6ffd2f08f0f1)
 
+BREAK
 
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6435d85d-de97-4fff-b524-8f109490cfa0)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0fa2575d-9cf9-4e82-9cff-256ca4c10dbe)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6f119fa8-0db8-4e36-8635-da23691b5227)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1b3c1466-63e2-4012-a2b6-d79fc1c9ce3a)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7a24675e-9f2f-4d02-b04d-5ac23632a22d)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2871ac90-ee7e-4e53-8b98-5b3ecfc31bc4)
 
 
 # Reflection
