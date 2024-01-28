@@ -1,13 +1,3 @@
-Username:
-cncs-sysadmin
-
-Password:
-eRtlemOndfIr
-
-IPMI IP: 192.168.7.158ESXI Root Password: B@seb@ll2o2o!
-
-# Deliverables
-
 # Steps
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/86e86819-fadd-434a-a181-6474948bb9e4)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0d605563-a412-4e57-b30a-ba0747812f78)
@@ -49,7 +39,3 @@ BREAK
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2871ac90-ee7e-4e53-8b98-5b3ecfc31bc4)
 
 Configure Firewall
-
-
-
-# Reflection
