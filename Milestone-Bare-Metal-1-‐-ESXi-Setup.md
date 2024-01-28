@@ -22,6 +22,9 @@ Now that our datastore has been configured we need to configure 1 virtual switch
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/580ccdf7-2ff5-4821-b327-b185c013a2cb)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8eb77670-2903-4e68-970f-d60dd85357e2)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/753350b5-543f-48ad-a2f1-13d9328b6e7a)
+
+Now we need to create our Firewall VM and our Ubuntu VM
+
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/fb85dca5-f8fd-4256-8605-059821cffc1c)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/199edca0-4b81-46dc-9e6b-678c9cfe2841)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a8c32660-70e2-4fa6-bcf0-62f9e7afa447)
