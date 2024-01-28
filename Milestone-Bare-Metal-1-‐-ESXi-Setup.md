@@ -6,6 +6,8 @@ The first step we have is to create our ESXI environment and install ESXI 8.0.0
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0d605563-a412-4e57-b30a-ba0747812f78)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/082331b7-9ca0-409c-9864-d41e6a93ea1a)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2b28f19b-fc17-4342-aa58-1ba3217ae963)
+
+Now that ESXI is set up we need to 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e9b8f8e4-d46e-4c0e-b1f3-a6c08809563e)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/ca7be905-d8c9-4cd4-83b4-c7aab1f5a0b6)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6e76c1de-a034-48ce-91d8-047bcaa6a994)
