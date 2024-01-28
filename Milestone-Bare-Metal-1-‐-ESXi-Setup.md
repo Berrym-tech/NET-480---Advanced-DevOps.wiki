@@ -29,7 +29,11 @@ BREAK
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/02884f1d-c709-47ee-820f-88f5febf448d)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/28c44698-e392-4a6a-82dd-6ffd2f08f0f1)
 
-BREAK
+Now that our firewall is up we need to get it running. I used the following IP;s to give myself internet access and a Lan network set up.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/48a7cd86-c69d-4e67-b57a-660c348ad298)
+
+Now we need to configure our Ubuntu Wan VM
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6435d85d-de97-4fff-b524-8f109490cfa0)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0fa2575d-9cf9-4e82-9cff-256ca4c10dbe)
@@ -48,4 +52,3 @@ Commands to make a new administrative user are as follows:
 * passwd Maxwell
 * usermod -a -G wheel Maxwell
 
-Configure Firewall
