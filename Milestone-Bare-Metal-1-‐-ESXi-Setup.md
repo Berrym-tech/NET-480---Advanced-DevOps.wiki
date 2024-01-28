@@ -1,6 +1,6 @@
 # Steps
 
-The first step we have is to create our firewall VM and add a second adapter to it.
+The first step we have is to create our ESXI environment and install ESXI 8.0.0
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/86e86819-fadd-434a-a181-6474948bb9e4)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0d605563-a412-4e57-b30a-ba0747812f78)
