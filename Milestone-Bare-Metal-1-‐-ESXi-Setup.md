@@ -38,4 +38,14 @@ BREAK
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7a24675e-9f2f-4d02-b04d-5ac23632a22d)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2871ac90-ee7e-4e53-8b98-5b3ecfc31bc4)
 
+Now that Ubuntu is installed, you need to configure the IP for it as well as make sure it can connect to the internet and lastly, you need to make an administrative user.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/9537ac67-4ccf-4023-a048-48afbd8f9962)
+
+Commands to make a new administrative user are as follows:
+
+* adduser Maxwell
+* passwd Maxwell
+* usermod -a -G wheel Maxwell
+
 Configure Firewall
