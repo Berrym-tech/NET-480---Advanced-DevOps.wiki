@@ -1,4 +1,7 @@
 # Steps
+
+The first step we have is to create our firewall VM and add a second adapter to it.
+
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/86e86819-fadd-434a-a181-6474948bb9e4)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0d605563-a412-4e57-b30a-ba0747812f78)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/082331b7-9ca0-409c-9864-d41e6a93ea1a)
