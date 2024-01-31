@@ -8,3 +8,26 @@
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/4315d099-51f4-4866-860a-8a6b5f6844c0)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/89cc2631-aabf-4025-8b5f-a4c5101bce68)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0913167b-05a5-4d37-aa96-db0d9f098090)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/fe629996-a70c-4c85-b937-afd20a43f3fd)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/ee31facc-971d-4449-9ab1-d88e5176d966)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/96264c8e-8409-4e2d-b342-8cce8087be73)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/94159009-e825-4382-907d-2e489e21e880)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/dcf0eeca-460e-4218-9e02-a4ad4d50c75c)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b0316c40-080a-4c7d-bc43-51f6a82038ad)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/950f7b55-865b-4f49-8232-d73d6a77d212)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6cd64e98-f88b-43df-9631-3e524b0c3a5d)
+
+BREAK
+
+From here you now need to run a few commands in terminal to change Date and Time to US Eastern Standard time and run updates. Run the command:
+
+* sconfig
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/745d0557-687a-40bd-ae43-145ab2cf89da)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b7dc88de-bff8-4597-bfa2-56716d7b3d95)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/4efd8d86-0a1c-4d2f-a7b1-b905eaab8efa)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/3dd7d263-8bca-4167-af1d-8ca5a2acc75b)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6f44bded-ee68-4ff7-a4d6-578298c10084)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/663da028-900e-4488-a674-0813db43c355)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7b4525a7-355c-47d6-af11-dd5c502d4499)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/fe12f70a-c2ef-41f6-a63b-29401d9c03d6)
