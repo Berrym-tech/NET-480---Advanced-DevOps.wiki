@@ -69,5 +69,7 @@ After this is done go to the Xubuntu WAN computer and ssh into the AD server. Th
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b557e9bf-515a-46ec-9040-1c68c132d56e)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1355f892-6f0c-4e13-a33f-14960a54bbdd)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d55b8c11-b625-4a8c-8dc9-89a4e5dfa926)
-![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8c31aafa-f5c6-4ae2-aefb-0effdd24bbbd)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d44c2ffa-0fe0-494f-9dee-107cd31ecbe2)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/80859d3b-e38d-48bc-8b99-a52b55210601)
+
 
