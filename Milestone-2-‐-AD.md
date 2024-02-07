@@ -46,3 +46,28 @@ After Sysprep is done and computer is shut down
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/de659355-fd60-4927-acc8-6e54cea6751d)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/709032d2-5974-4f84-9400-a8f9c76b9114)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/071700a3-4d5a-41d1-9452-ce9b47ef3029)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/fc0bb2ec-3bbe-4eb2-a7a9-1aa13ef6f631)
+
+# Configure AD
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/76508f87-46b2-41ca-9045-0890083bb37d)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/58c988f5-1213-440f-9620-ec6001fc9be8)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8e9e6183-0e6e-4a5a-8f1a-ca094b64f6bf)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e5272788-eb2b-4a90-a329-613e4c43731e)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7d9a8420-6e27-4e02-ac59-d0cbcd63ed5b)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/cac6e1a5-0e9d-448b-8e0a-d40b51de8518)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/03c5646d-3c55-4be0-9dda-f87f4d9d3cb7)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d0503278-dacf-4eb3-81b8-164becfb7e79)
+
+After this is done go to the Xubuntu WAN computer and ssh into the AD server. This is where we will be setting up our AD from.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8eec4291-19c3-448b-a642-76b6a27cbdd6)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/151ee56d-5a57-430d-a48b-a884a6282266)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b83d2f0d-36ab-4329-b4ce-08fa32ff5545)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1239f341-960c-4ae4-a8c0-11fa63f64305)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b557e9bf-515a-46ec-9040-1c68c132d56e)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1355f892-6f0c-4e13-a33f-14960a54bbdd)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d55b8c11-b625-4a8c-8dc9-89a4e5dfa926)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8c31aafa-f5c6-4ae2-aefb-0effdd24bbbd)
+
