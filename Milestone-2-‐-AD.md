@@ -40,6 +40,9 @@ From here you now need to run a few commands in terminal to change Date and Time
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/46935dce-e25a-49aa-b79c-5584d249985d)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/24458180-777d-4eea-b4d8-76327d499ff0)
 
+Wget this file https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 and then comment out the last 2 lines. Un-comment every other line regarding the Deployer account then run the script. After this is done, take the 3rd to last line, copy it, paste it into PowerShell, and run it.
+
 After Sysprep is done and computer is shut down
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/de659355-fd60-4927-acc8-6e54cea6751d)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/709032d2-5974-4f84-9400-a8f9c76b9114)
