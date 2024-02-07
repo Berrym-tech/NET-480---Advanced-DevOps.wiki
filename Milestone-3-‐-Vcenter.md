@@ -24,3 +24,7 @@
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/3a351ee1-5a7c-4f2c-af6a-10cac3e7aa99)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6880fe05-2358-4bb8-8e02-bb08a8baf1da)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/4790901c-2d8d-477d-8239-279828bd89f1)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c5368116-4fdd-45e3-8495-b584e61cd3bb)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b368de9f-b3a4-42cf-9932-8c96aa40b47f)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d1cf5aff-a481-4a85-a4cc-867b80a3cb7c)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e5135f0e-4446-40c3-b5c0-8de354732c15)
