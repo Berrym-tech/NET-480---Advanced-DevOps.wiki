@@ -14,7 +14,9 @@
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/94159009-e825-4382-907d-2e489e21e880)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/dcf0eeca-460e-4218-9e02-a4ad4d50c75c)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b0316c40-080a-4c7d-bc43-51f6a82038ad)
-![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/950f7b55-865b-4f49-8232-d73d6a77d212)
+
+Don't Set the Admin Password just use the keys CTRL + Shift + F3
+
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6cd64e98-f88b-43df-9631-3e524b0c3a5d)
 
 BREAK
@@ -37,3 +39,7 @@ From here you now need to run a few commands in terminal to change Date and Time
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e2286c59-4490-4a43-ba14-877c5a78cade)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/46935dce-e25a-49aa-b79c-5584d249985d)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/24458180-777d-4eea-b4d8-76327d499ff0)
+
+After Sysprep is done and computer is shut down
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/de659355-fd60-4927-acc8-6e54cea6751d)
