@@ -18,4 +18,19 @@ The next step we need to do is create a new Organization Unit called accounts an
 Once this is all setup we need to navigate to our Vcenter page and click on administration to add our Vcenter to our Domain
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a554b59e-b1b3-4a0b-8b37-97739ea54ff8)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a47ce349-c622-4f13-8d15-a8746ec3bf6c)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8ff356db-9891-4e77-b57b-085143c36751)
 
+Once at configuration you will need to click on adding this vcenter to a domain and then you will see a page similar to the one below
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/df8cfdf0-d4b8-4b52-82e8-e709efa81848)
+
+After you get to this area, click on join AD and fill out the prompt
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/3c555548-10e5-464c-80a6-4de26c02474a)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d86936e7-bf8a-4854-b837-cc983f1b33e8)
+
+After this has been added, reboot vcenter to apply the changes. To do this go to system configuration, select Vcenter.maxwell.local and then hit reboot node.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/246d4f23-33d1-4f71-8e86-354276e49556)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/bde567c0-23b4-4504-98b6-1279299837fb)
