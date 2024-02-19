@@ -75,6 +75,7 @@ Once in Powershell I had to make sure everything was configured correctly so I r
 
 After this was done I set the following things according to Devin's commands from greenmountaincyber.com:
 
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e3efbea7-76b1-47b9-aa12-274ae1d8de2d)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e04d1f6a-85c3-41d5-8edd-47c80d0abd97)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/fa743daf-aca3-4c1d-b388-d57187ea5f73)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e6b2f083-c106-4975-9f9e-90c520ff21eb)
