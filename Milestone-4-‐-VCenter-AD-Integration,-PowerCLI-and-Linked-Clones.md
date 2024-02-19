@@ -79,6 +79,7 @@ After this was done I set the following things according to Devin's commands fro
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/fa743daf-aca3-4c1d-b388-d57187ea5f73)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e6b2f083-c106-4975-9f9e-90c520ff21eb)
 
-After these were set I ran them in the PowerShell terminal again to test if they were set correctly.
+After these steps were in order I just repeated them over for my Pfsense Firewall VM and my Ubuntu-VM's and the only thing I changed was the snapshot base.
 
-![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/5c34e7a9-6abe-4f3b-97bb-3df14d34adf4)
+# Steps for Milestone 4.3
+
