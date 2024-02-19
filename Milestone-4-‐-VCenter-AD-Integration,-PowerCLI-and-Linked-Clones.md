@@ -40,3 +40,11 @@ Once you reboot your system log back in, go back to configuration and click on I
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7ce60661-3dc7-426f-a61e-440289e48c8a)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/be08be20-f8ee-4505-875f-db7f6cca9686)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c088021f-a2b8-48e4-bf15-ef33a5c039c0)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b8671578-7b27-4754-b740-88798cef96a6)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/97dfbf33-5c69-4dce-8d0a-99b6560f3ada)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d11ede83-8226-47de-bd3f-1205f79c9cd9)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/68ac3bfc-1a65-40ee-a6b7-b6d5f165581a)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1c83b7b2-128c-420c-9e27-734e4b76a0d0)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c619a5bb-9748-45b7-b017-d1264302486f)
+
+After all this was done I restarted my node to apply all the changes that I just did.
