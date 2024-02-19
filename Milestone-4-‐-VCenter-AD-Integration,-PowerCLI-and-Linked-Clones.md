@@ -51,3 +51,10 @@ After all this was done I restarted my node to apply all the changes that I just
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/66075544-0963-4455-9613-bd551ab61154)
 
+# Steps for Milestone 4.2
+Next run the following commands from root:
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/36cad147-e5fd-4c65-a56c-b0ee59a8c0f3)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8627e6f2-8c35-4179-8391-edb6e07fb682)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a462b9a9-3272-481f-a365-afcdcd63107b)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6d817636-e5e4-473f-b1e8-04088606a90c)
