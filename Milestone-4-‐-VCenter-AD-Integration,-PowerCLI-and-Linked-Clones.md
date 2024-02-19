@@ -1,4 +1,4 @@
-# Steps
+# Steps for Milestone 4.1
 The starting point for us is to login to our Xubuntu-WAN VM and ssh into our Domain Controller.
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/45dff61f-d1a1-4594-8cf7-abb87c106519)
@@ -47,4 +47,7 @@ Once you reboot your system log back in, go back to configuration and click on I
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1c83b7b2-128c-420c-9e27-734e4b76a0d0)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c619a5bb-9748-45b7-b017-d1264302486f)
 
-After all this was done I restarted my node to apply all the changes that I just did.
+After all this was done I restarted my node to apply all the changes that I just did. When the node restarted and I logged back in I was able to log back in via my domain user.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/66075544-0963-4455-9613-bd551ab61154)
+
