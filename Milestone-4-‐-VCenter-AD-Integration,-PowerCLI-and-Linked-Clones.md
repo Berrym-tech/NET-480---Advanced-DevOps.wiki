@@ -91,4 +91,39 @@ This is the base image commands for Ubuntu
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/4bf4aadc-7db2-4bea-90f7-7fb1e7514431)
 
 # Steps for Milestone 4.3
+To start we need to create 2 new folders, PROD and BASEVM
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8873a9bb-fd65-4b07-9bc8-2001e105a510)
+
+Once these folders are created move everything connected to production needs to be in PROD and all VM's with the label .base needs to be in the BASEVm's folder
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c646271d-37d1-4a66-9108-e76734f2a7d5)
+
+After you have moved all VM's to the correct locations, download an Ubuntu 22.04.1 Server ISO and put it on one of your datastores.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/94614f24-6c18-44b0-b719-6f221a385117)
+
+After this is done you need to create a new Ubuntu-Serve VM
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2e4dbee7-e17e-414c-a4ee-903f8e2e9361)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1b86affc-22fe-47a9-a26f-4c0a50ce5955)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6a4a1dc8-4ec1-4606-a214-964e7f15b8ac)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b7eb1c10-f8ac-4702-8078-f575aa0a1a37)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6f2f184a-9e8b-44b9-bb5e-9ef4b4d4a49f)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/05fe85de-ed4d-4684-8b59-b2b5b582d14f)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/93380af0-e4f4-4107-8867-074f8a97fe30)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1e417bf8-1468-41f9-94ba-ecb47159f2dd)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6abeeeb1-ae46-4ea5-9d98-a3f5f86e920f)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c50d9e0a-ed6d-4556-8a59-c0d29e9ce9f3)
+
+Now that the VM has been created, I powered it on, logged in then ran the following commands while in root:
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/20742315-1e14-4cd2-80ab-a60dbe324eb5)
+
+After disabling IPv6, I ran the following script that we pulled from GreenMountainCyber.com and exicuted it:
+
+* wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh && sudo bash ubuntu-server.sh
+
+Once the scrip ran through we had to shut the VM down and then it was set to be cloned:
+
 
