@@ -128,7 +128,9 @@ Once the scrip ran through we had to shut the VM down and then it was set to be 
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7444a787-763e-4fe3-8a75-c0868abaa728)
 
-After everything was set we took a snapshot of the recently created VM
+After everything was set we took a snapshot of the recently created VM then made a clone of the VM called AWX:
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d37f707e-8b1c-47ac-bf5f-af3fb8a9ff68)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/ec6ac790-1aa3-4e73-bdd4-f4a7a282ccda)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c98a0de6-a51c-4cf1-905a-b332b69ec969)
 
