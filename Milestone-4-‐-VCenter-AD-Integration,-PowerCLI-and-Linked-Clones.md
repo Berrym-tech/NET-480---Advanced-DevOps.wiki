@@ -134,3 +134,7 @@ After everything was set we took a snapshot of the recently created VM then made
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/ec6ac790-1aa3-4e73-bdd4-f4a7a282ccda)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c98a0de6-a51c-4cf1-905a-b332b69ec969)
 
+On the new awx server I ran a ip addr command and found that I have gotten a DHCP address from the DHCP pool I made:
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1bddb0cb-d787-4a1e-8c9c-67a29dcb5124)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/1ab07ee6-568d-4f73-be9f-1e4e73fc444c)
