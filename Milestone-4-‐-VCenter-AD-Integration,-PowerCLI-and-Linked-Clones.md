@@ -82,5 +82,12 @@ After this was done I set the following things according to Devin's commands fro
 
 After these steps were in order I just repeated them over for my Pfsense Firewall VM and my Ubuntu-VM's and the only thing I changed was the snapshot base.
 
+This is the base image commands for PFsense
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e861b191-ff3b-4ea1-a984-4755b7599d4f)
+
+This is the base image commands for Ubuntu
+
+
 # Steps for Milestone 4.3
 
