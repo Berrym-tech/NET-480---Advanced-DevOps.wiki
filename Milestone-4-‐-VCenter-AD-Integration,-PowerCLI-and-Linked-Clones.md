@@ -75,7 +75,7 @@ Once in Powershell I had to make sure everything was configured correctly so I r
 
 After this was done I set the following things according to Devin's commands from greenmountaincyber.com:
 
-![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/3cfdaa4b-0610-47fb-925a-f3d0ad1d1945)
+
 
 After these were set I ran them in the PowerShell terminal again to test if they were set correctly.
 
