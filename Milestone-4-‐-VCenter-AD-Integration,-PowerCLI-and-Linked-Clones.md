@@ -58,3 +58,25 @@ Next run the following commands from root:
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8627e6f2-8c35-4179-8391-edb6e07fb682)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a462b9a9-3272-481f-a365-afcdcd63107b)
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/6d817636-e5e4-473f-b1e8-04088606a90c)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/0ce7203a-1e20-4b3d-b46e-0245d8e466f0)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/45aa7959-b367-44da-b912-76d0d75da423)
+
+After these commands were run I needed to install powershell on my Xubuntu box and I did this by running the following command:
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/993f1a87-a1a8-465c-a797-2f20bcb05917)
+
+I then used the command below to get me into powershell:
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e29dad4b-a2b8-42c2-a5f7-c8d603c54088)
+
+Once in Powershell I had to make sure everything was configured correctly so I ran the following commands to do so:
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/8aed73a9-89ab-450d-8dae-9ab89a21ade1)
+
+After this was done I set the following things according to Devin's commands from greenmountaincyber.com:
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/3cfdaa4b-0610-47fb-925a-f3d0ad1d1945)
+
+After these were set I ran them in the PowerShell terminal again to test if they were set correctly.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/5c34e7a9-6abe-4f3b-97bb-3df14d34adf4)
