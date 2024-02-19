@@ -88,6 +88,7 @@ This is the base image commands for PFsense
 
 This is the base image commands for Ubuntu
 
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/4bf4aadc-7db2-4bea-90f7-7fb1e7514431)
 
 # Steps for Milestone 4.3
 
