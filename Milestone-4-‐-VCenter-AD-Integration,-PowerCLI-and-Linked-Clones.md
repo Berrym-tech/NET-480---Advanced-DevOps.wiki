@@ -38,3 +38,5 @@ After this has been added, reboot vcenter to apply the changes. To do this go to
 Once you reboot your system log back in, go back to configuration and click on Identity sources:
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7ce60661-3dc7-426f-a61e-440289e48c8a)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/be08be20-f8ee-4505-875f-db7f6cca9686)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c088021f-a2b8-48e4-bf15-ef33a5c039c0)
