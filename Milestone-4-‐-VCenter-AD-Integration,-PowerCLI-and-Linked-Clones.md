@@ -126,4 +126,9 @@ After disabling IPv6, I ran the following script that we pulled from GreenMounta
 
 Once the scrip ran through we had to shut the VM down and then it was set to be cloned:
 
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7444a787-763e-4fe3-8a75-c0868abaa728)
+
+After everything was set we took a snapshot of the recently created VM
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d37f707e-8b1c-47ac-bf5f-af3fb8a9ff68)
 
