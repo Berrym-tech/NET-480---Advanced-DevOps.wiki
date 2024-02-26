@@ -67,3 +67,8 @@ From here navigate to wherever this package downloaded to and then run the comma
 
 ## Link to Github Code
 
+First I had to create a git repo for DevOps and from here we could get started
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/61f6adec-b446-4f77-adea-5a48ad7c1889)
+
+Code Link:
