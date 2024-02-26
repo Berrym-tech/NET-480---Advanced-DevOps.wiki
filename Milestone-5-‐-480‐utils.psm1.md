@@ -55,5 +55,15 @@ Assign License to vcenter
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a2d3602e-c4e9-4ed0-ba8f-c793091c8594)
 
+## Installing Visual Studio Code
+
+First Navigate to the Visual Studio Code Download Page and download the .deb package
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/496728e6-21ee-46fc-8124-5a05e1e392b4)
+
+From here navigate to wherever this package downloaded to and then run the command shown below.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e4833909-a5be-4787-a81b-dbff615241f5)
+
 ## Link to Github Code
 
