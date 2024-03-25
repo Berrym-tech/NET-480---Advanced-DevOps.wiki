@@ -39,3 +39,20 @@ From this I then decided to take a quick snapshot just in case anything ever bro
 
 ## 7.2 DHCP Services on fw-blue1 and a static (or dynamic) route on 480-fw
 
+For this portion of the lab we need to get into our PFsense firewall and make a change adding a static route to our BLUEX-LAN. Got to System >> Routing
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b8423510-c15d-4711-ab59-e9eb34f6d577)
+
+From here create a new Gateway for the Blue-fw
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/42ff0b36-e082-4177-a997-b48fd3c6d04d)
+
+From here go to the Static Routes tab and add a static route for BLUEX-LAN
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/07bb24ba-c206-46c4-941a-ea1fabcd4c1e)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/cdba2176-3651-4efa-8d53-6b9bbdb30927)
+
+Once this is done create your 2 new yaml files fw-blue-vars.yaml and vyos-blue.yml. You can see them at the code portion of this repository under the NET-480---Advanced-DevOps-main folder.
+
+## 7.3 Post Provisioning Rocky-1-3 with Ansible
+
