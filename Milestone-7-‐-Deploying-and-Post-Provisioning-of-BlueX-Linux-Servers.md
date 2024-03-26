@@ -59,3 +59,6 @@ Once this is done create your 2 new yaml files fw-blue-vars.yaml and vyos-blue.y
 to start this off, I copied Devins code in the Demo Video for Rocky 1-3 and modified the linux.yaml file a little with my Rocky host IP's and my own public key shown below
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/39939e87-553b-42cf-ab67-d8f1659fb0bc)
+
+## 7.4  Post Provisioning Ubuntu 1-2 with Ansible
+
