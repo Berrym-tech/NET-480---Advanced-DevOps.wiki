@@ -14,3 +14,5 @@ Once this image is created, sysprep it and then save it to the BASEVM folder. On
 
 Once this VM was created I ran the Linked Clone command again to put an Xubuntu Desktop on the Blue network to manage Wazuh
 
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d20899af-9d5a-4b73-a498-b1fe513dd9f8)
+
