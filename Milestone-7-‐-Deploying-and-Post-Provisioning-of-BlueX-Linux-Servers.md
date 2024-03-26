@@ -63,3 +63,4 @@ to start this off, I copied Devins code in the Demo Video for Rocky 1-3 and modi
 
 ## 7.4  Post Provisioning Ubuntu 1-2 with Ansible
 
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/d995fd28-6513-4718-ac9f-ce67e6cb92c5)
