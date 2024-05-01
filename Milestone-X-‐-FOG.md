@@ -60,3 +60,15 @@ After the prompts ran through I was able to log into fog using the default crede
 
 ![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/93c26aae-5385-4607-b667-93b16e1572f4)
 
+Once here you can navigate to the top bar to Hosts
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/884d3be1-14b2-4508-a5f7-dacec75f6b5e)
+
+From Hosts you can click on the green down arrow or the orange up arrow to either deploy or capture an image
+
+Green is to Deploy
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a50b04f0-3fb6-4b04-b3b2-c9473355e12b)
+
+Orange is to capture
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a3c00bf4-72c0-497e-8e0f-e958acc9414d)
+
