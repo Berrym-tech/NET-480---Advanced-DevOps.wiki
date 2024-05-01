@@ -26,3 +26,37 @@ Once the prep work for Fog is done, I followed Devins video on creating / settin
 
 * https://drive.google.com/file/d/1SvKK7z8B4tnCm7jNgKElpEuBAKsFXp61/view
 
+I basically mounted my second drive and configured it using the commands below.
+
+* fdisk /dev/sdb
+* fdisk -l
+* mkfs.ext4 /dev/sdb1
+* useradd fog
+* passwd fog
+* usermod -aG wheel fog
+* exit
+
+From here I logged into the fog user and navigated to the root folder
+
+* cd ~
+* mkdir images
+
+I then went to nano /etc/fstab and edited the last line of the file and added this
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/2c160a96-8456-4318-be4c-562dcbe97fcb)
+
+From here I went and installed git so I could clone the fog project repo
+
+*sudo yum install git
+* git clone https://github.com/FOGProject/fogproject.git
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7f42954f-37f7-408c-9d6f-0b02de5107ad)
+
+Once I had this all set I went to the fogproject/bin/ and from here I ran the fog installfog.sh. Once this had been run I decided to set the following settings as shown as below.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e179bfa7-aeef-4f7c-94c7-66edecd267f3)
+
+After the prompts ran through I was able to log into fog using the default credentials
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/93c26aae-5385-4607-b667-93b16e1572f4)
+
