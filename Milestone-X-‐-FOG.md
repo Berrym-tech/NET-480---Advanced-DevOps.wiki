@@ -1,0 +1,28 @@
+# Steps
+
+The first step you want to do is to create a new Rocky 8 VM from scratch with the stats of 2 CPU cores, 2 GB of RAM and 1 20 GB drive and a 40 GB drive.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/3ffd5004-fdf5-4012-a248-92233da8d1b1)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/762e1702-22bb-48a5-8e32-e59c5752dc30)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a216191e-44e5-4806-b5d6-728c8731bee2)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/62b97fd5-1407-4232-a73c-38128b8a7177)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/53b9136d-68b2-4e7e-a9d2-83e5cce57f6a)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/7e29c6b6-32dd-45a7-aff1-a8a264b58d47)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/486db91c-1621-43e7-9a82-72473d426a1e)
+
+Once the Fog server is by powered on then the next step Install OpenSSH and disable IPv6. After this is done Power down and detatch the ISO and take a base snapshot called Fog.base. After this is done we need to run our linked clone script to create a linked clone of Fog.
+
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/343a3309-f6be-4a77-adce-1e17953b5d8a)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a1f38020-9122-4251-abba-fdf03356a5bd)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/b36dcfc0-a7fa-40e1-9792-6bda2faca3cc)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/e3153c60-25ed-48a0-b1ea-31ab84bd363f)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/866db9f0-dffc-429e-bad2-8c27bd550a0d)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/30c16e55-8a6c-48fa-91f1-9c954e0b7e57)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/a38fa86b-94ae-462b-8d5a-d17426b0705c)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/c0952218-a8ff-4aa9-b6d7-300d743524ff)
+![image](https://github.com/Berrym-tech/NET-480---Advanced-DevOps/assets/71224774/bb39b846-fb58-4553-a314-38d5c587cbe0)
+
+Once the prep work for Fog is done, I followed Devins video on creating / setting up fog
+
+* https://drive.google.com/file/d/1SvKK7z8B4tnCm7jNgKElpEuBAKsFXp61/view
+
